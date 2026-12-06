@@ -173,6 +173,13 @@ Admins are promoted via CLI: `npm run admin:promote`.
 
 ---
 
+## Unit Testing
+
+- Add or update Vitest unit tests for every new or changed reusable business-logic function in `actions/`, `services/`, `lib/`, `schemas/`, and `app/api/`.
+- Put tests in the matching area under `tests/`. Add a test file for a new source module; extend the existing test file when the source module already has one.
+- Cover meaningful success, failure, and boundary behavior. Mock external dependencies such as Prisma, authentication, Redis, storage, email, and network calls.
+- Run the focused test file while iterating and run `pnpm test` before completing the change.
+
 ## Database Schema — Model Summary
 
 | Model                                  | Purpose                                            |
