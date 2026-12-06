@@ -1,3 +1,63 @@
+## [1.8.1](https://github.com/algeriantechmakers/badir-core-web/compare/1.8.0...1.8.1) (2026-11-16)
+
+### Bug Fixes
+
+- contact us page hydration mismatch and 307 redirect to login ([aebca97](https://github.com/algeriantechmakers/badir-core-web/commit/aebca9719d4317d8fe564f86bee1e16d6bcb059c))
+
+# [1.8.0](https://github.com/algeriantechmakers/badir-core-web/compare/1.7.2...1.8.0) (2026-11-06)
+
+### Bug Fixes
+
+- added logo croping and bg fallback for no bg logos + added missing env vars for rustfs ([901731f](https://github.com/algeriantechmakers/badir-core-web/commit/901731fb81fd536812dfb0bb7a4aed9aa7b2e937))
+- added missing return buttonss ([bf88424](https://github.com/algeriantechmakers/badir-core-web/commit/bf8842417475914b8c9661b9bd480f01cf23448e))
+- correct way of fetching initiative participation by user id + its unit tests ([2961a18](https://github.com/algeriantechmakers/badir-core-web/commit/2961a18d51f74e336ca41532ecbccc5485e3ce14))
+- ideompotency while creating an initiative in case of failed image upload ([9f3efba](https://github.com/algeriantechmakers/badir-core-web/commit/9f3efbadc077307fc83bc1fe50b0f95ab0c8be12))
+
+### Features
+
+- added newsletter for not registered guest users ([bc1f564](https://github.com/algeriantechmakers/badir-core-web/commit/bc1f564dd724bc397d124ae410c3b2bcfb9b782b))
+- added the missed email verification afetr signup ([78e25b2](https://github.com/algeriantechmakers/badir-core-web/commit/78e25b2127f5e9432207b462b7eaa06bb3cee4cc))
+- allowed org owner to change some data during pending period ([b850ec6](https://github.com/algeriantechmakers/badir-core-web/commit/b850ec695f2ea7d54335595d570cd882e34dde64))
+
+## [1.7.2](https://github.com/algeriantechmakers/badir-core-web/compare/1.7.1...1.7.2) (2026-11-02)
+
+### Bug Fixes
+
+- add sanitization, user guards, and tighten admin action tests ([f29b029](https://github.com/algeriantechmakers/badir-core-web/commit/f29b029c0f1727363a05c5456566b6ae78af4a24))
+- docker migrator image tags in pr pipeline ([07fe65c](https://github.com/algeriantechmakers/badir-core-web/commit/07fe65cad68938844f5bdd4af0bf9cb31704cfee))
+
+## [1.7.1](https://github.com/algeriantechmakers/badir-core-web/compare/1.7.0...1.7.1) (2026-10-26)
+
+### Bug Fixes
+
+- docker migrator image tags in release pipeline ([58b37bf](https://github.com/algeriantechmakers/badir-core-web/commit/58b37bfa3816015172ce480d0e8ed9807437f227))
+
+# [1.7.0](https://github.com/algeriantechmakers/badir-core-web/compare/1.6.0...1.7.0) (2026-10-26)
+
+### Features
+
+- add pgadmin and restore rustfs config ([965f9b6](https://github.com/algeriantechmakers/badir-core-web/commit/965f9b69a38764bdede5b1e011d986a2563117c0))
+
+# [1.6.0](https://github.com/algeriantechmakers/badir-core-web/compare/1.5.0...1.6.0) (2026-10-18)
+
+### Bug Fixes
+
+- arabic org labels, script env fix, minio publisher ([d099d0d](https://github.com/algeriantechmakers/badir-core-web/commit/d099d0d412f7d3b89d128ee64d0ae07baa5c6aa3))
+- some ui and reflections ([eef5ae0](https://github.com/algeriantechmakers/badir-core-web/commit/eef5ae0b918487202a2321083396ba37b79d088c))
+
+### Features
+
+- added reports system for users, organizations and posts ([8e18583](https://github.com/algeriantechmakers/badir-core-web/commit/8e18583824fd0c7db494fa52ab19353ea6295685))
+- freeze/unfreeze and remove administrative actions in admin panels ([f54cb6b](https://github.com/algeriantechmakers/badir-core-web/commit/f54cb6b794cba26bbc479fb50e79d839ae8d5967))
+- freeze/unfreeze and remove user accounts management actions ([7978488](https://github.com/algeriantechmakers/badir-core-web/commit/7978488d5c12b52b7961dd87fe9323286b7ffdb7))
+- restore user and organization features with tailored error messages for server failures ([1ad1260](https://github.com/algeriantechmakers/badir-core-web/commit/1ad1260bc0ac13b8dd6edf6810b04a4542608bc3))
+
+# [1.5.0](https://github.com/algeriantechmakers/badir-core-web/compare/1.4.0...1.5.0) (2026-10-09)
+
+### Features
+
+- switch local storage manager from minio to rustfs ([3a34528](https://github.com/algeriantechmakers/badir-core-web/commit/3a345287b69148acaa451e6eba93d6fceb22b692))
+
 # [1.4.0](https://github.com/algeriantechmakers/badir-core-web/compare/1.3.0...1.4.0) (2026-10-01)
 
 ### Bug Fixes
