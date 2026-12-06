@@ -8,6 +8,8 @@
 
 ### Core Functionality
 
+_For more information, see the [Implemented Functional Requirements](https://docs.tools.algeriantechmakers.online/share/dkg5k902px/p/existing-functional-requirements-aFtRQjV55M)_
+
 - **Initiative Discovery**: Browse and search community initiatives with advanced filtering
 - **User Authentication**: Secure login/signup for individuals and organizations
 - **Profile Management**: Complete user profiles with location and preferences
@@ -35,7 +37,7 @@
 - **React 19** - UI library
 - **TypeScript** - Type-safe development
 - **Tailwind CSS 4** - Utility-first CSS framework with RTL support
-- **Shadcn/UI & Radix UI** - Accessible, composable components
+- **Shadcn/UI & Base UI** - Accessible, composable components
 
 ### Backend & Database
 
@@ -51,9 +53,10 @@
 - **DOMPurify** - HTML sanitization
 - **sanitize-html** - Content sanitization (both client-side and server-side)
 - **html-react-parser** - Safe HTML rendering in React (both client-side and server-side)
-- **cheerio** - Server-side HTML parsing and manipulation
 
 ## Architecture Overview
+
+_For more details, see the [Architecture & Technologies](https://docs.tools.algeriantechmakers.online/share/fa01htkond/p/architecture-and-technologies-LxY4enIACc)_
 
 ### Folder Structure
 

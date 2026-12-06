@@ -28,7 +28,7 @@ The core loop: organizers (users or organizations) post initiatives → communit
 | File storage            | Supabase / Cloudflare R2 (local: RustFS via Docker, S3 API on port 9000) |
 | Forms                   | React Hook Form + Zod                                                    |
 | Rich text               | TipTap editor                                                            |
-| HTML safety             | DOMPurify (client), sanitize-html + cheerio (server), html-react-parser  |
+| HTML safety             | DOMPurify (client), sanitize-html (server), html-react-parser            |
 | Transactional email     | Nodemailer + react-email templates (SMTP)                                |
 | Newsletter / bulk email | MailerLite API                                                           |
 | Rate limiting           | Redis                                                                    |
