@@ -1,6 +1,5 @@
 "use server";
 import { auth } from "@/lib/auth";
-import { InitiativeService } from "@/services/initiatives";
 import { StorageHelpers } from "@/services/storage";
 import { BUCKETS } from "@/types/Statics";
 import { headers } from "next/headers";
@@ -10,7 +9,6 @@ import { extractStoragePath } from "@/services/storage";
 import { UserService } from "@/services/user";
 import { prisma } from "@/lib/db";
 import { v4 as uuidv4 } from "uuid";
-import { isManagementRole } from "@/lib/permissions";
 
 /**
  * Returns the public URL for a file stored in object storage.
@@ -77,7 +75,7 @@ export async function uploadUserProfileImage(
     });
 
     revalidatePath("/profile");
-    return { success: true };
+    return { success: true, data: { image: imageUrl } };
   } catch (err) {
     console.error(err);
     return { success: false, error: "فشل رفع الصورة" };
@@ -143,7 +141,7 @@ export async function uploadOrganizationLogo(
     });
 
     revalidatePath("/profile");
-    return { success: true };
+    return { success: true, data: { logo: imageUrl } };
   } catch (err) {
     console.error(err);
     return { success: false, error: "فشل رفع الصورة" };

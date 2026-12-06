@@ -70,7 +70,7 @@ export default function UserProfileForm({
     if (result.success) {
       toast.success("تم تحديث الصورة بنجاح");
       router.refresh();
-      const newImg = await getUserImage();
+      const newImg = result.data?.image || null;
       if (newImg) setUserImage(newImg);
       window.dispatchEvent(new Event("profile-image-updated"));
     } else {

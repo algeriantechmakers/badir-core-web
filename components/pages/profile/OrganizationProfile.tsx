@@ -87,7 +87,7 @@ export default function OrganizationProfileForm({
     if (result.success) {
       toast.success("تم تحديث الشعار بنجاح");
       router.refresh();
-      const newLogo = await getOrganizationLogo();
+      const newLogo = result.data?.logo || null;
       if (newLogo) setOrgLogo(newLogo);
       window.dispatchEvent(new Event("profile-image-updated"));
     } else {
