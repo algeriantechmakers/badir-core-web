@@ -5,7 +5,7 @@ import { useForm, Controller } from "react-hook-form";
 import FormInput from "@/components/form-input";
 import { UserProfile } from "@/schemas/userProfileSchema";
 import { handleFileUpload, mimeTypeToExtension } from "@/lib/utils";
-import { BUCKET_MIME_TYPES, BUCKET_SIZE_LIMITS } from "@/types/Statics";
+import { getAvatarUploadError } from "@/lib/avatar-upload-validation";
 import { educationalLevelOptions } from "@/schemas";
 import { sexOptions } from "@/schemas/signupUserSchema";
 import { toast } from "sonner";
@@ -64,6 +64,12 @@ export default function UserProfileForm({
   const router = useRouter();
 
   const handleUploadImage = async (file: File) => {
+    const validationError = getAvatarUploadError(file);
+    if (validationError) {
+      toast.error(validationError);
+      return;
+    }
+
     const formData = new FormData();
     formData.append("file", file);
     const result = await uploadUserProfileImage(formData);

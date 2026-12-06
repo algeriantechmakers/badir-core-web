@@ -9,6 +9,7 @@ import { extractStoragePath } from "@/services/storage";
 import { UserService } from "@/services/user";
 import { prisma } from "@/lib/db";
 import { v4 as uuidv4 } from "uuid";
+import { getAvatarUploadError } from "@/lib/avatar-upload-validation";
 
 /**
  * Returns the public URL for a file stored in object storage.
@@ -37,8 +38,13 @@ export async function uploadUserProfileImage(
   if (!session?.user) return { success: false, error: "يجب تسجيل الدخول" };
   const userId = session.user.id;
 
-  const file = formData.get("file") as File;
-  if (!file) return { success: false, error: "لم يتم العثور على الملف" };
+  const fileValue = formData.get("file");
+  if (!(fileValue instanceof File)) {
+    return { success: false, error: "لم يتم العثور على الملف" };
+  }
+  const file = fileValue;
+  const validationError = getAvatarUploadError(file);
+  if (validationError) return { success: false, error: validationError };
 
   try {
     const arrayBuffer = await file.arrayBuffer();
@@ -94,6 +100,14 @@ export async function uploadOrganizationLogo(
   if (!session?.user) return { success: false, error: "يجب تسجيل الدخول" };
   const userId = session.user.id;
 
+  const fileValue = formData.get("file");
+  if (!(fileValue instanceof File)) {
+    return { success: false, error: "لم يتم العثور على الملف" };
+  }
+  const file = fileValue;
+  const validationError = getAvatarUploadError(file);
+  if (validationError) return { success: false, error: validationError };
+
   const userWithOrg = await prisma.user.findUnique({
     where: { id: userId },
     include: { organization: true },
@@ -103,9 +117,6 @@ export async function uploadOrganizationLogo(
 
   const orgId = userWithOrg.organization.id;
   const orgLogo = userWithOrg.organization.logo;
-
-  const file = formData.get("file") as File;
-  if (!file) return { success: false, error: "لم يتم العثور على الملف" };
 
   try {
     const arrayBuffer = await file.arrayBuffer();
