@@ -1,5 +1,7 @@
 const BASE32 = "0123456789bcdefghjkmnpqrstuvwxyz";
 /**
+ * *Note: this is for future use.*
+ *
  * Encodes a latitude and longitude into a geohash string with the specified precision.
  * @param latitude
  * @param longitude
