@@ -1,3 +1,12 @@
+## [1.8.2](https://github.com/algeriantechmakers/badir-core-web/compare/1.8.1...1.8.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* add sanitization, user guards, and tighten admin action tests ([668d6d3](https://github.com/algeriantechmakers/badir-core-web/commit/668d6d3b740d1d3e31d05e126325593bb2cade92))
+* added size and type verificatin of uplaoded images with ui feedback ([dfb7231](https://github.com/algeriantechmakers/badir-core-web/commit/dfb7231c507241c2f69ef9eabb8d38901f7c3e52))
+* optimized profile image fetch and updated marquees ([c371650](https://github.com/algeriantechmakers/badir-core-web/commit/c3716504ebf9dedf09e9255b6d112c53e26b2612))
+
 ## [1.8.1](https://github.com/algeriantechmakers/badir-core-web/compare/1.8.0...1.8.1) (2026-11-16)
 
 ### Bug Fixes
