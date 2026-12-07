@@ -28,7 +28,7 @@ The core loop: organizers (users or organizations) post initiatives → communit
 | File storage            | Supabase / Cloudflare R2 (local: RustFS via Docker, S3 API on port 9000) |
 | Forms                   | React Hook Form + Zod                                                    |
 | Rich text               | TipTap editor                                                            |
-| HTML safety             | DOMPurify (client), sanitize-html + cheerio (server), html-react-parser  |
+| HTML safety             | DOMPurify (client), sanitize-html (server), html-react-parser            |
 | Transactional email     | Nodemailer + react-email templates (SMTP)                                |
 | Newsletter / bulk email | MailerLite API                                                           |
 | Rate limiting           | Redis                                                                    |
@@ -173,6 +173,13 @@ Admins are promoted via CLI: `npm run admin:promote`.
 
 ---
 
+## Unit Testing
+
+- Add or update Vitest unit tests for every new or changed reusable business-logic function in `actions/`, `services/`, `lib/`, `schemas/`, and `app/api/`.
+- Put tests in the matching area under `tests/`. Add a test file for a new source module; extend the existing test file when the source module already has one.
+- Cover meaningful success, failure, and boundary behavior. Mock external dependencies such as Prisma, authentication, Redis, storage, email, and network calls.
+- Run the focused test file while iterating and run `pnpm test` before completing the change.
+
 ## Database Schema — Model Summary
 
 | Model                                  | Purpose                                            |
@@ -230,10 +237,18 @@ Object storage: local = RustFS (S3-compatible, port 9000, console on 9001); prod
 
 <!-- BEGIN:nextjs-agent-rules -->
 
-# This is NOT the Next.js you know
+## This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

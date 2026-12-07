@@ -24,6 +24,7 @@ export const prismaMock = {
   initiativeParticipant: model(),
   initiativePost: model(),
   organization: model(),
+  postAttachment: model(),
   postEmailQueue: model(),
   session: model(),
   user: model(),

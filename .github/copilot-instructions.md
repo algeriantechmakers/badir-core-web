@@ -28,7 +28,7 @@ The core loop: organizers (users or organizations) post initiatives → communit
 | File storage            | Supabase / Cloudflare R2 (local: RustFS via Docker, S3 API on port 9000) |
 | Forms                   | React Hook Form + Zod                                                    |
 | Rich text               | TipTap editor                                                            |
-| HTML safety             | DOMPurify (client), sanitize-html + cheerio (server), html-react-parser  |
+| HTML safety             | DOMPurify (client), sanitize-html (server), html-react-parser            |
 | Transactional email     | Nodemailer + react-email templates (SMTP)                                |
 | Newsletter / bulk email | MailerLite API                                                           |
 | Rate limiting           | Redis                                                                    |
@@ -172,6 +172,13 @@ Admins are promoted via CLI: `npm run admin:promote`.
 - **Partial unique index**: `UserInitiativeRating` uses a partial unique index (`WHERE user_id IS NOT NULL`) enforced via raw SQL `$executeRaw` — Prisma upsert cannot handle this
 
 ---
+
+## Unit Testing
+
+- Add or update Vitest unit tests for every new or changed reusable business-logic function in `actions/`, `services/`, `lib/`, `schemas/`, and `app/api/`.
+- Put tests in the matching area under `tests/`. Add a test file for a new source module; extend the existing test file when the source module already has one.
+- Cover meaningful success, failure, and boundary behavior. Mock external dependencies such as Prisma, authentication, Redis, storage, email, and network calls.
+- Run the focused test file while iterating and run `pnpm test` before completing the change.
 
 ## Database Schema — Model Summary
 

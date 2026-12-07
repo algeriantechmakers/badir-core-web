@@ -1,6 +1,5 @@
 "use server";
 import { auth } from "@/lib/auth";
-import { InitiativeService } from "@/services/initiatives";
 import { StorageHelpers } from "@/services/storage";
 import { BUCKETS } from "@/types/Statics";
 import { headers } from "next/headers";
@@ -10,7 +9,7 @@ import { extractStoragePath } from "@/services/storage";
 import { UserService } from "@/services/user";
 import { prisma } from "@/lib/db";
 import { v4 as uuidv4 } from "uuid";
-import { isManagementRole } from "@/lib/permissions";
+import { getAvatarUploadError } from "@/lib/avatar-upload-validation";
 
 /**
  * Returns the public URL for a file stored in object storage.
@@ -39,8 +38,13 @@ export async function uploadUserProfileImage(
   if (!session?.user) return { success: false, error: "يجب تسجيل الدخول" };
   const userId = session.user.id;
 
-  const file = formData.get("file") as File;
-  if (!file) return { success: false, error: "لم يتم العثور على الملف" };
+  const fileValue = formData.get("file");
+  if (!(fileValue instanceof File)) {
+    return { success: false, error: "لم يتم العثور على الملف" };
+  }
+  const file = fileValue;
+  const validationError = getAvatarUploadError(file);
+  if (validationError) return { success: false, error: validationError };
 
   try {
     const arrayBuffer = await file.arrayBuffer();
@@ -77,7 +81,7 @@ export async function uploadUserProfileImage(
     });
 
     revalidatePath("/profile");
-    return { success: true };
+    return { success: true, data: { image: imageUrl } };
   } catch (err) {
     console.error(err);
     return { success: false, error: "فشل رفع الصورة" };
@@ -96,6 +100,14 @@ export async function uploadOrganizationLogo(
   if (!session?.user) return { success: false, error: "يجب تسجيل الدخول" };
   const userId = session.user.id;
 
+  const fileValue = formData.get("file");
+  if (!(fileValue instanceof File)) {
+    return { success: false, error: "لم يتم العثور على الملف" };
+  }
+  const file = fileValue;
+  const validationError = getAvatarUploadError(file);
+  if (validationError) return { success: false, error: validationError };
+
   const userWithOrg = await prisma.user.findUnique({
     where: { id: userId },
     include: { organization: true },
@@ -105,9 +117,6 @@ export async function uploadOrganizationLogo(
 
   const orgId = userWithOrg.organization.id;
   const orgLogo = userWithOrg.organization.logo;
-
-  const file = formData.get("file") as File;
-  if (!file) return { success: false, error: "لم يتم العثور على الملف" };
 
   try {
     const arrayBuffer = await file.arrayBuffer();
@@ -143,7 +152,7 @@ export async function uploadOrganizationLogo(
     });
 
     revalidatePath("/profile");
-    return { success: true };
+    return { success: true, data: { logo: imageUrl } };
   } catch (err) {
     console.error(err);
     return { success: false, error: "فشل رفع الصورة" };

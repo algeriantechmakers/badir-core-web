@@ -93,10 +93,7 @@ importers:
         version: 1.19.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       better-auth:
         specifier: ^1.6.26
-        version: 1.6.26(@prisma/client@6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3))(next@16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0))(prisma@6.19.2(typescript@5.9.3))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(vitest@5.0.5)
-      cheerio:
-        specifier: ^1.2.0
-        version: 1.2.0
+        version: 1.6.26(@prisma/client@6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3))(next@16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(prisma@6.19.2(typescript@5.9.3))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(vitest@5.0.5)
       class-variance-authority:
         specifier: ^0.7.1
         version: 0.7.1
@@ -146,11 +143,11 @@ importers:
         specifier: ^0.544.0
         version: 0.544.0(react@19.1.1)
       next:
-        specifier: ^16.3.0
-        version: 16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0)
+        specifier: ^16.5.0
+        version: 16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       next-pwa:
         specifier: ^5.6.0
-        version: 5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(esbuild@0.28.1)(next@16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0))(supports-color@8.1.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
+        version: 5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(esbuild@0.28.1)(next@16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(supports-color@8.1.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
@@ -2333,237 +2330,237 @@ packages:
       }
     engines: { node: ">=18" }
 
-  "@img/sharp-darwin-arm64@0.35.3":
+  "@img/sharp-darwin-arm64@0.35.6":
     resolution:
       {
-        integrity: sha512-RMnFX7YQsMoh7lWfcM4NEHHymBX/rLuKNPVM84XE9ONPcaSCDgE7CHIHpSgPcO2xcRthgBy1HfNO319mwhIAkg==,
+        integrity: sha512-KYADSb7k/uEBsH4qROTt7d3Kyw/6EhJ7U3cfAnS3lNLahelMWpLkCNkkYQEcC0fvo2B5v4zbRS+iNvcARKS57A==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [arm64]
     os: [darwin]
 
-  "@img/sharp-darwin-x64@0.35.3":
+  "@img/sharp-darwin-x64@0.35.6":
     resolution:
       {
-        integrity: sha512-Xo+5uFBtLN0BKqieTxiFzFPQAUlBbbH5iBKyRX/z1JrbnYsHTfKJnUfL8+p2TPXr1pXqao4eeL4Rl144uDpK9w==,
+        integrity: sha512-JmPryNzWaIMVgJp0wtGH9Cnzg2y9iZBCh0ZpydpjX81GrrJ6TV5fdZ2iqY/41dzXZNi7zUfNCrOEO/gyxb9WzA==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [x64]
     os: [darwin]
 
-  "@img/sharp-freebsd-wasm32@0.35.3":
+  "@img/sharp-freebsd-wasm32@0.35.6":
     resolution:
       {
-        integrity: sha512-lUxcqWIj2wMQ9BrwNjngcr1gWUr5xgaGThBRqPPalIC2n67Cqj1uPh8NnA/ZhAg8hUbKl+kVHKwgUIwe6ZYPrg==,
+        integrity: sha512-LJKJXPzEEodPm/sxojGM3Hyw+ZRLEyiGWb7kbFSKp45Myu5z6Nz8AtXvPxRPYLqrovf57fVx2vMJjp8QpyK1kw==,
       }
     engines: { node: ">=20.9.0" }
     os: [freebsd]
 
-  "@img/sharp-libvips-darwin-arm64@1.3.2":
+  "@img/sharp-libvips-darwin-arm64@1.3.5":
     resolution:
       {
-        integrity: sha512-9J6ypZFpQBj4YnePGoq/S38w6nz+vqg5WZLrLGY4YuSemdMq47GMLBPO42MzwdGwpg/agZ7xzZcFHa48xlywfg==,
+        integrity: sha512-MJiGpG6czDeMzK6UdnrrCLYJEouGtLtsqiZZK8MOk0i+GPuKQ+lcpt7Hdi28h5Q0PLGpgTSm1AdWtAxSn6CD+A==,
       }
     cpu: [arm64]
     os: [darwin]
 
-  "@img/sharp-libvips-darwin-x64@1.3.2":
+  "@img/sharp-libvips-darwin-x64@1.3.5":
     resolution:
       {
-        integrity: sha512-m2pW1n6cns9VaubNwsZ+c3CRYjxNQWgJ5gPlnL1nbBcpkBvFm6SCFN5o0psFHI8w9n11NKhFkeEDns98tiqbEw==,
+        integrity: sha512-jFJxbGYWkY2heVwjNBMGq0C3p/iXO185mnTXXHmMsSU++/gUJRKRaeyEkNXAMq4/G5S+0wgI9cgJi6uPI+N1xw==,
       }
     cpu: [x64]
     os: [darwin]
 
-  "@img/sharp-libvips-linux-arm64@1.3.2":
+  "@img/sharp-libvips-linux-arm64@1.3.5":
     resolution:
       {
-        integrity: sha512-dqVSFynCox4C/J8kT16V7SIFAns0IjgLwkvYT7p8LQVmJ5OS5b6tI9IGflxTeuBS//zXeFIUbwt5dwxyZ17cnA==,
+        integrity: sha512-uobFASVW42cKPBb+Vzk/ISzq9POzJ2BurZFvZqamTctzBxcAHc8mOBg3m+kxywHoDaOFziZeTg6uCcMv3s3vkA==,
       }
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linux-arm@1.3.2":
+  "@img/sharp-libvips-linux-arm@1.3.5":
     resolution:
       {
-        integrity: sha512-1eMLzy92I4J6rmi4mAT8yC3HxOtniyGELlzGbNMLLeqe052ahFQ0h6LFq+lh5DsDIdYViIDst08abvSbcEdLXQ==,
+        integrity: sha512-rxz62CIW3nu8nVQtjNzLsxU3I590vF3KyD5WIlGAxkFRAF8SRgCxuwJDxMUDFoRXDohHFuBO9l3KNOBY4FfPzQ==,
       }
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linux-ppc64@1.3.2":
+  "@img/sharp-libvips-linux-ppc64@1.3.5":
     resolution:
       {
-        integrity: sha512-3z0NHDxD6n5I9gc05U1eW1AyRm+Gznzq3naMrthPNqE6oYykcogW0l/jfpJdjYnuNl8R7yI9pNbE1XiUeyq0Aw==,
+        integrity: sha512-GGNQrxW1GlzSrAYU1s0e6Uf8w24xefGnqxdeC5nebMq/3vG5zhn1nejvUOEmCP97K2W8OnE3jkz+mJiYZonR9g==,
       }
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linux-riscv64@1.3.2":
+  "@img/sharp-libvips-linux-riscv64@1.3.5":
     resolution:
       {
-        integrity: sha512-bsb4rI+NldGOsXuej2r8OdSS8+zXDVaCWxyWrcv6kneTOlgAHtZABRzBBCwdsPiD90J4myNJuHpg6kA20ImW/w==,
+        integrity: sha512-GPkVkpYZ0SUIntq4rVW5rdw9MDYCMHnRk4rk7jUb9kyBHaK4hZIyzaco5c4scbcOrihrx00ju2moYIVwaQb76g==,
       }
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linux-s390x@1.3.2":
+  "@img/sharp-libvips-linux-s390x@1.3.5":
     resolution:
       {
-        integrity: sha512-/ABshyj8gCpyIrNXnHn4LorDJ0HHm1VhXPBlxZ8zAtfVPAaSafXPGn+sUSIRiwaSBy0mmFjSjiXI5mkcwdChKQ==,
+        integrity: sha512-euEyiYAiYzQsQaMiD2ozdHIhv6z7zpQAQ/+DF4U+rK+WX5O/HOtoUG4gzE9RDG3SnH14fjmb0doIETOmSXIXnQ==,
       }
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linux-x64@1.3.2":
+  "@img/sharp-libvips-linux-x64@1.3.5":
     resolution:
       {
-        integrity: sha512-ITPEtgffGJ0S6G9dRyw/366tJQqFRcHWPHhC+Stpg3Z8AEMrDrTr2lhdz4f/Y/HMbRh//7Z5mBzEpVdi62Oc3w==,
+        integrity: sha512-3VGDsRGFGVidz6AIeLWYxNlo6yZizVkEr0O3dgex6rsNHtCm6jgIj6bseSfOamn8Nq/Hcw6JZ9TxTT5ASjy+Sg==,
       }
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-libvips-linuxmusl-arm64@1.3.2":
+  "@img/sharp-libvips-linuxmusl-arm64@1.3.5":
     resolution:
       {
-        integrity: sha512-zE9EdiUzUmg5mDT5a1rk5fYJ6GWPloTwWBYDS14naqHsL+EaMpDj1AWnpLgh3u0YCORv2Tt50wrcrpYqkP97Kw==,
+        integrity: sha512-9HL8D3phclHet2O7tYDc2iCvXWwK53K2Aq8vAhyRP0sGlaaPkNrjPSIHB0Zv70OV/k2XEOfM/R/TOQZf5YqTuA==,
       }
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  "@img/sharp-libvips-linuxmusl-x64@1.3.2":
+  "@img/sharp-libvips-linuxmusl-x64@1.3.5":
     resolution:
       {
-        integrity: sha512-m0lrLiUt+lBYnCFr8qV/65yMR4E/c7/wf78I5eKTdkEakFAlZ9QlzEM3QIhhAwVeUhLAHLcCq7a7Vszq/oFNZQ==,
+        integrity: sha512-jqKulDPZucLJvnGhItA8h48eIiV8NbN5pPhYfv2KOYAA7JhuKSLIyrkhXcSoOpeTGpp6M9ALEPWR3WSD1lWTFg==,
       }
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  "@img/sharp-linux-arm64@0.35.3":
+  "@img/sharp-linux-arm64@0.35.6":
     resolution:
       {
-        integrity: sha512-QgKDspHPnrU+GQ55XPhGwyhC8acLVOOSyAvo1oVfFmrIXLkDNmGWzAfDZ4xK8oSA1qBQrALcHX0G5UZni/SuFQ==,
+        integrity: sha512-XcdFuf3VFqBnbe6GzK2HJVrm4qxZFjvVt7MUO3+kIY2vVVt92/6RgnFlyYPr2jIMMYh2L0u3y6Cu51W+vlDeXg==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linux-arm@0.35.3":
+  "@img/sharp-linux-arm@0.35.6":
     resolution:
       {
-        integrity: sha512-affVWCTLooy8TSxbDx2qkzuDeaWLNVBA+P//FNBirHsXpP2fuBhk5AuboYUnrDnzoXes8GFjpTx0SBFOCRg+FA==,
+        integrity: sha512-Bt+upJ9wz8U77LRFAX+Js8m4YV77rSJzQaproiujWp+iuGixrb5K7fiB45r4z6Ggr2bNKtwOTAAYz/QwfLtGjw==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linux-ppc64@0.35.3":
+  "@img/sharp-linux-ppc64@0.35.6":
     resolution:
       {
-        integrity: sha512-sMd8rDxmpLOwv/7N44klFjOD5DUO7FLdjiXDI0hoxYaf7Ar262dQIEkosE98bps+5HPLtp/EvNqeqQtOycP/IA==,
+        integrity: sha512-kjOL3DyNNtMZp/yMMNjak5F0LrAB0tdkI23mq5vLBqKBbT/z4+Xm3BIt588j/1OIuj2/zT37B6HuuL65KLDUJQ==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linux-riscv64@0.35.3":
+  "@img/sharp-linux-riscv64@0.35.6":
     resolution:
       {
-        integrity: sha512-0Eob78yjlYPfL5vMNWAW55l3R9Y6BQS/gOfe0ZcP9mEz9ohhKSt4im1hayiknXgf8AWrFqMvJcKIdmLmEe7yeQ==,
+        integrity: sha512-Py3xmzx9Kdfon125Y8mhUxty+8HT002EZvXpO/5ChlBUssL7/wTsdioqe90ssgcKUacBIY6XPWDCNy3ga3vO7g==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linux-s390x@0.35.3":
+  "@img/sharp-linux-s390x@0.35.6":
     resolution:
       {
-        integrity: sha512-KgAxQ0DxpNOq1rG2t5cgTgShJFGSuU7XO45cqC+1NVOuZnP6tlgZRuSYOfNupGkHID0o3cJOsw4DVeJpMovcGw==,
+        integrity: sha512-zaUowlVkx7BNhLh4FwTiR3rPK24BzgdS31V2FBdYZPVPqCjevlWj+UyoEvAjUEsaVAIBBWvJ3ykExLgMAIz/rQ==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linux-x64@0.35.3":
+  "@img/sharp-linux-x64@0.35.6":
     resolution:
       {
-        integrity: sha512-8pqvxubL2PGdhlPy6GLqzDYMUjyRmKAwKHYKixpdJYBUK7PJ0C029XdsnpFIdgRZG68fZiGdHVWcKPvtiPB4cA==,
+        integrity: sha512-z3/TzV7HWy04uyYKJwZPoUIbiKeFhDZCfDbnSs8QidcXNT+EIWm5TqveYCRqcpN3prdZsG4rp58ImdPZXmeKQQ==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  "@img/sharp-linuxmusl-arm64@0.35.3":
+  "@img/sharp-linuxmusl-arm64@0.35.6":
     resolution:
       {
-        integrity: sha512-Vz0iQjzzcSX3HCbfwFfCSG/9SCIqyO0mH2sXyiHaAYfBk0cRsCWXRyQYX0ovCK/PAQBbTzQ0dsPQHh5MAFL59w==,
+        integrity: sha512-1Zm1Fls7MArY5PYUDb9NXjm12oKCmhMoT0gd2u+gIzzXURtEe00Z7iBOYmgHmeSOk2vnQt1mQ73wvnRoWLT5Ag==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  "@img/sharp-linuxmusl-x64@0.35.3":
+  "@img/sharp-linuxmusl-x64@0.35.6":
     resolution:
       {
-        integrity: sha512-6O1NPKcDVj9QEdg7Hx549EX8U0rp6yXQERqru6yRN7fGBn32UvIRJUlWnk+8xDCiG76hXVBbX82NZ/ZKr0euIg==,
+        integrity: sha512-PW4giS1EckJ9xRssMaqByoapbipIlHqeisneFxzyMfe6DzWm7l0n7P/6pYXisNKVG0YCLpGi2O7SHlap0qn7Fg==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  "@img/sharp-wasm32@0.35.3":
+  "@img/sharp-wasm32@0.35.6":
     resolution:
       {
-        integrity: sha512-cZ0XkcYGpHZkqW6iCkqTcmUC0CD9DhD5d/qeZlZkfRBn6GnHniZXLUo5+9xw8Iv76YE6LQFN9YNBlKREcCG76w==,
+        integrity: sha512-rHnklXQRJbyqcbSXK6mKSep9M9XM70xtiYQfwmlgzlWDgXutzvDXRL8Si2lYleuypW1VENqZoupsiKJEaS0kjg==,
       }
     engines: { node: ">=20.9.0" }
 
-  "@img/sharp-webcontainers-wasm32@0.35.3":
+  "@img/sharp-webcontainers-wasm32@0.35.6":
     resolution:
       {
-        integrity: sha512-2rnq7bX3NzeR2T4YWgz8qiG4h3TSdMe+vN1iQXpJleSJ3SM5zQ8Fy2SyyXAWlbxpEZ2Y+Z4u1BePgJEYbSy80Q==,
+        integrity: sha512-N7Bw58M1wpNGLdW7i0PQ79Mrp9btFePJEee68kD1ucxBcMbEwbQHGrzClqDZ1S7eNDK5LuSqs661VwW9LilAlA==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [wasm32]
 
-  "@img/sharp-win32-arm64@0.35.3":
+  "@img/sharp-win32-arm64@0.35.6":
     resolution:
       {
-        integrity: sha512-4bPwFdMbeC4JQ8L8LOyWp6nsHcboP5fxkp6iPOXz2Vg49R42TuMs2whkJ5OAP4/Ul035qOzy0AecOF9VOscn4w==,
+        integrity: sha512-KpzGhqW+gri4DQI2qWNSWFluXyX6Ads+9I+zAvfTzBJGPV77M8fx7pNSrt/U9LiYpgQwLFxINl0QpKckYD5h3A==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [arm64]
     os: [win32]
 
-  "@img/sharp-win32-ia32@0.35.3":
+  "@img/sharp-win32-ia32@0.35.6":
     resolution:
       {
-        integrity: sha512-r53mXsBN6lFUDiST764SvgwUdHAqM4rPAiDzAmf4fLoB6X/rkfyTrLCg6+g17wJJiCmB3JYgHuUldCWUIRFSXw==,
+        integrity: sha512-c/6yly6sQDY0C4f95WJ798K6pkzVETMrxCoWeaZAS7G/GKdQAgJXZZ410KhTle0xsmVYn1APJgiuSERRIgX4FQ==,
       }
     engines: { node: ^20.9.0 }
     cpu: [ia32]
     os: [win32]
 
-  "@img/sharp-win32-x64@0.35.3":
+  "@img/sharp-win32-x64@0.35.6":
     resolution:
       {
-        integrity: sha512-D4y1vNeZrIIJCN+uHaWVtH86B+aCrdMYYjicy9pXHvbGZeGYLLSd3wdVuC37FxVXlU1ARsk84eKWfWMXGYEqvA==,
+        integrity: sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ==,
       }
     engines: { node: ">=20.9.0" }
     cpu: [x64]
@@ -2747,10 +2744,10 @@ packages:
         integrity: sha512-ZVWUcfwY4E/yPitQJl481FjFo3K22D6qF0DuFH6Y/nbnE11GY5uguDxZMGXPQ8WQ0128MXQD7TnfHyK4oWoIJQ==,
       }
 
-  "@next/env@16.3.0":
+  "@next/env@16.5.0":
     resolution:
       {
-        integrity: sha512-o9r1S0BNiNreHP9Vs+Qnqd9kviDkJh8xIACY7UFZSmiGbbQRzPBBosvHzAU4TULHOIuOj/18RSsyz2qrREmIFw==,
+        integrity: sha512-OjJ76ZNpTqioAHu8DI2MEx5J0hmHwaRHq/rN7KHb0HkjNiryFwvcQ+6hg3WrrFaIBrA7CyyeYm0Sbsy2FQw5uA==,
       }
 
   "@next/eslint-plugin-next@15.5.4":
@@ -2759,77 +2756,180 @@ packages:
         integrity: sha512-SR1vhXNNg16T4zffhJ4TS7Xn7eq4NfKfcOsRwea7RIAHrjRpI9ALYbamqIJqkAhowLlERffiwk0FMvTLNdnVtw==,
       }
 
-  "@next/swc-darwin-arm64@16.3.0":
+  "@next/safe-image-optimization-darwin-arm64@0.0.5":
     resolution:
       {
-        integrity: sha512-55hpqq18bEVAlxedlTt3tFqZmKg2nUXT1kn1G/BGEy0R13h3LwtwHPVzzjG6P4LLeOHE32PFDQUVaJEWvBEZBw==,
+        integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==,
+      }
+    cpu: [arm64]
+    os: [darwin]
+
+  "@next/safe-image-optimization-darwin-x64@0.0.5":
+    resolution:
+      {
+        integrity: sha512-SpqHyvCK+jtk3M+59OVW03TMhBzTiCIUBsXyRljwywbY55TaihFHeh0LbIxEx4jICQ/bSP/WtaD4CzBjYqU8Jg==,
+      }
+    cpu: [x64]
+    os: [darwin]
+
+  "@next/safe-image-optimization-freebsd-wasm@0.0.5":
+    resolution:
+      {
+        integrity: sha512-S/xpJgpT896h4810OAeeuktMUvpYZkufyZNmtJt1IqJ//0a/nRrDjS8gN2UZZqkdiZ26mGYQCxBj8TpObcDzHg==,
+      }
+    os: [freebsd]
+
+  "@next/safe-image-optimization-linux-arm64-gnu@0.0.5":
+    resolution:
+      {
+        integrity: sha512-pZYheG6IhQq12VBIdLtUAtbq1yPNzNQEYfqZJXqtQ1+P19rejv44Wxrtfe3JaAciOo+UTXeM+rS9FICrwWJ7/w==,
+      }
+    cpu: [arm64]
+    os: [linux]
+    libc: [glibc]
+
+  "@next/safe-image-optimization-linux-arm64-musl@0.0.5":
+    resolution:
+      {
+        integrity: sha512-g2lSdTmpnU2ULugbJtNhzhV669YSpPY6byzu7YV/7qV03jbqagfH8P4YimUAsh19WXNqggSYbdR1UlQ//z1n1Q==,
+      }
+    cpu: [arm64]
+    os: [linux]
+    libc: [musl]
+
+  "@next/safe-image-optimization-linux-riscv64-gnu@0.0.5":
+    resolution:
+      {
+        integrity: sha512-N1R6Dznkh17P0YMNCBQ51L92wEsiDP9aN8XyscAl0oCV7wUopTKLK48FY7WQRNh24jwmOOUDW7IN+QL5ULN8TA==,
+      }
+    cpu: [riscv64]
+    os: [linux]
+    libc: [glibc]
+
+  "@next/safe-image-optimization-linux-x64-gnu@0.0.5":
+    resolution:
+      {
+        integrity: sha512-rxBGESBTQdfisRmo+FgeQCVlPW5MQNLG3A6SSRsXNvQKO7K94jeVcauKNC/q1XVLbLxESBIyCEl8Gn766IqZiw==,
+      }
+    cpu: [x64]
+    os: [linux]
+    libc: [glibc]
+
+  "@next/safe-image-optimization-linux-x64-musl@0.0.5":
+    resolution:
+      {
+        integrity: sha512-KEi4amkdIZWcjhs8p1oadtcyYMJFczwgmv3yuwoCFevOf1X2Xz0nkM1zu6HFnwOUQMqnzpMaDccxBkGovbPqtg==,
+      }
+    cpu: [x64]
+    os: [linux]
+    libc: [musl]
+
+  "@next/safe-image-optimization-webcontainers-wasm@0.0.5":
+    resolution:
+      {
+        integrity: sha512-IhmSJ+5fTIVQW8bWqtviIQo43RZuiVmoJaCOB86Bi2tRrov1GdrFOvA9dboUJXy4sgCy38wxt2Ea0aLWLhG1+w==,
+      }
+    cpu: [wasm32]
+
+  "@next/safe-image-optimization-win32-arm64-msvc@0.0.5":
+    resolution:
+      {
+        integrity: sha512-P1NN2LzIXhZ79/F5VP+BURACSoqF7UnGT9Xm8fGFg4SHFRjxA3kT0czdEPkSkYOnNtpcUc5G4gkONBV9nTT4kQ==,
+      }
+    cpu: [arm64]
+    os: [win32]
+
+  "@next/safe-image-optimization-win32-x64-msvc@0.0.5":
+    resolution:
+      {
+        integrity: sha512-TgGf3u/dnGZnnHd+BPBnZC80Uj7qt5ZGVF8sH2yc5+qTPZZERnqAhLW2/r6KTCdf/E0dIJWmka7KYOtyF5zqjw==,
+      }
+    cpu: [x64]
+    os: [win32]
+
+  "@next/safe-image-optimization@0.0.5":
+    resolution:
+      {
+        integrity: sha512-KlYlGEYo8Jc80n00QN9d2UALO5V92sk8/b7iR1/AFgVEtmU+gXK5OWCSBIt+a3+jUPe4clOXEi8LaQuXVKEbLw==,
+      }
+    engines: { node: ">= 20.9.0" }
+    peerDependencies:
+      "@next/safe-image-optimization-wasm32": 0.0.5
+    peerDependenciesMeta:
+      "@next/safe-image-optimization-wasm32":
+        optional: true
+
+  "@next/swc-darwin-arm64@16.5.0":
+    resolution:
+      {
+        integrity: sha512-Bi33Vc53rj+ufWkp6cNQJZF0ipyBgSytN1+Be7DMO0z1XQndl51W8t2gVbxAMQCebpaVLbDvUKDSRIkJ+mT96Q==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [darwin]
 
-  "@next/swc-darwin-x64@16.3.0":
+  "@next/swc-darwin-x64@16.5.0":
     resolution:
       {
-        integrity: sha512-SOi96kSaF5T+0wW4koiM1bWzSPwjzTesC1p3df+FjdOi5LIQkBK/blxh7HdoKnNuI4PURF1OO7TZqtfnbWDSgw==,
+        integrity: sha512-FRX4oVXdMblWYQNhJF3/tSd4yDtDIcJs4Kogt50kFoSbz/DnU9QGOAw4Imtv25SPs9o33rP7xcFwRG2o9LlnzQ==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [darwin]
 
-  "@next/swc-linux-arm64-gnu@16.3.0":
+  "@next/swc-linux-arm64-gnu@16.5.0":
     resolution:
       {
-        integrity: sha512-P0gZAoPMF4dyTRzhmkV4PrqVzSOB6t4mC1oI3c4dqijJ+OVEVx5clIXAKR4/uQpsqw2KKM/0D5tVumcR2r5blg==,
+        integrity: sha512-brm9ei8qi+z3LyWsdZOSjOLxdhq0ohUYL1aDG7ERwawJECCPeejMzVGEVrG6L40A5JHpkARq4gl/PBUzaRizmw==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  "@next/swc-linux-arm64-musl@16.3.0":
+  "@next/swc-linux-arm64-musl@16.5.0":
     resolution:
       {
-        integrity: sha512-tXXGKJw0m37O0eKJARVTX/TheKPhz0QFVtVVZXmOig+9YKLQOSP6hvf2pxv5DO7CLEJyTHx3Pg043CDQkv1G4Q==,
+        integrity: sha512-FflgsUED69t0wt5+Iu0nnQXEvRYum9A8KvJgZCelvILYMke4W/XkZ/uVBcGvLw29kan/n0jCEhCQ7qsUBovXLg==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  "@next/swc-linux-x64-gnu@16.3.0":
+  "@next/swc-linux-x64-gnu@16.5.0":
     resolution:
       {
-        integrity: sha512-pjGxK5EY7yWml78ALejFkWmgHsU7wbFQrISiugpH6FbUJhgEvw3xFZ/EBAtLl7QtL0WdQKiG9eWJ3mOKGTukHw==,
+        integrity: sha512-v7d+ytOVCwFs4cFUwkpl0naczJw1WeML23JUUPf5Db7Q0bqGAAh5bmdQJTDyYmCUMkH3x8YY9wVkJCQR35Wmww==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  "@next/swc-linux-x64-musl@16.3.0":
+  "@next/swc-linux-x64-musl@16.5.0":
     resolution:
       {
-        integrity: sha512-sjo++Xx+lomlPs3HRsHWhVDyGG6ms1kGW5EtHLERdII8AyG1i+f6aq68xHREO6AEMlhjTNEWBSmfJfqm9orf7g==,
+        integrity: sha512-WPirUqmwM9WcBn7J1hVNrr4/Gfm0XOw1Lgbir2xGYOPEJXSOgIGMdDCIfoQr90VL65SwIZcx3ms+IqJO4xf5Gg==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  "@next/swc-win32-arm64-msvc@16.3.0":
+  "@next/swc-win32-arm64-msvc@16.5.0":
     resolution:
       {
-        integrity: sha512-C5JSgiO54wURdaxdEUIXqkz04uMqC9UmPX1gtDrV/5Tf1UowdWYI8uA5hfFbPolTlp0q4KZ60xlHePNibf0VIw==,
+        integrity: sha512-xVIZ30JBomw8NbR4EYAAUNtgA62AAvrYA1R4f280tcC/tXspirpg2v/Gj8Q9NPnC5vARwJsC2uGjqTNds2Q8cw==,
       }
     engines: { node: ">= 10" }
     cpu: [arm64]
     os: [win32]
 
-  "@next/swc-win32-x64-msvc@16.3.0":
+  "@next/swc-win32-x64-msvc@16.5.0":
     resolution:
       {
-        integrity: sha512-fDOggsweNb5SSw0ZKVk6U+gxSyGFFlIBY/LBc1r8GUj4u/6t6oArL+Pmkg0MBnsgR+KkdsURilVH4F3GXUGepA==,
+        integrity: sha512-oYw8PhjiF/vs0EMowkzmCvkZ906dNI3rnTLt2NipsDVJLBtytyvexUQMHc0koRaSNcteSlMuaiRXhU8y6TZvBw==,
       }
     engines: { node: ">= 10" }
     cpu: [x64]
@@ -4164,7 +4264,9 @@ packages:
         integrity: sha512-CUGXpnPkVdjUCbix+83sWLW9VFgQOm44MDOx/ihITJMAnOZKvL8YYIc7DR9pP/tZ8CIRvMiON/TucvygqbHO3w==,
       }
     engines: { node: ">=18.0.0" }
-    deprecated: Deprecated due to a bug in custom logger data redaction. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with this
+        version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   "@smithy/credential-provider-imds@4.5.2":
     resolution:
@@ -4225,16 +4327,16 @@ packages:
         integrity: sha512-lR8q/9W7hZpMWweNiAKU7NQerBnzQQLvi8qnTDU/fxItPhtZVMbPV3lbCwjhIlNBe9Bbr5V+KHshvWmVSG9cxQ==,
       }
 
-  "@swc/helpers@0.5.15":
-    resolution:
-      {
-        integrity: sha512-JQ5TuMi45Owi4/BIMAJBoSQoOJu12oOk/gADqlcUL9JEdHB8vyjUSsxqeNXnmXHjYKMi2WcYtezGEEhqUI/E2g==,
-      }
-
   "@swc/helpers@0.5.19":
     resolution:
       {
         integrity: sha512-QamiFeIK3txNjgUTNppE6MiG3p7TdninpZu0E0PbqVh1a9FNLT2FRhisaa4NcaX52XVhA5l7Pk58Ft7Sqi/2sA==,
+      }
+
+  "@swc/helpers@0.5.24":
+    resolution:
+      {
+        integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==,
       }
 
   "@tabby_ai/hijri-converter@1.0.5":
@@ -6339,12 +6441,6 @@ packages:
       }
     engines: { node: ">=8" }
 
-  boolbase@1.0.0:
-    resolution:
-      {
-        integrity: sha512-JZOSA7Mo9sNGB8+UjSgzdLtokWAky1zbztM3WRLCbZ70/3cTANmQmOdR7y2g+J0e2WXywy1yS468tY+IruqEww==,
-      }
-
   bowser@2.14.1:
     resolution:
       {
@@ -6489,19 +6585,6 @@ packages:
         integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==,
       }
     engines: { node: ^12.17.0 || ^14.13 || >=16.0.0 }
-
-  cheerio-select@2.1.0:
-    resolution:
-      {
-        integrity: sha512-9v9kG0LvzrlcungtnJtpGNxY+fzECQKhK4EGJX2vByejiMX84MFNQw4UxPJl3bFbTMw+Dfs37XaIkCwTZfLh4g==,
-      }
-
-  cheerio@1.2.0:
-    resolution:
-      {
-        integrity: sha512-WDrybc/gKFpTYQutKIK6UvfcuxijIZfMfXaYm8NMsPQxSYvf+13fXUJ4rztGGbJcBQ/GF55gvrZ0Bc0bj/mqvg==,
-      }
-    engines: { node: ">=20.18.1" }
 
   chevrotain-allstar@0.3.1:
     resolution:
@@ -6888,25 +6971,12 @@ packages:
         integrity: sha512-COtn4EROW5dBGlE/4PiKnh6rZpAPxDeFLaEEwt4i10jpDMFt2EhQGS79QmmrO+iKCHv0PU/HrOWEhijFd1x99Q==,
       }
 
-  css-select@5.2.2:
-    resolution:
-      {
-        integrity: sha512-TizTzUddG/xYLA3NXodFM0fSbNizXjOKhqiQQwvhlspadZokn1KDy0NZFS0wuEubIYAV5/c1/lAr0TaaFXEXzw==,
-      }
-
   css-tree@3.2.1:
     resolution:
       {
         integrity: sha512-X7sjQzceUhu1u7Y/ylrRZFU2FS6LRiFVp6rKLPg23y3x3c3DOKAwuXGDp+PAGjh6CSnCjYeAul8pcT8bAl+lSA==,
       }
     engines: { node: ^10 || ^12.20.0 || ^14.13.0 || >=15.0.0 }
-
-  css-what@6.2.2:
-    resolution:
-      {
-        integrity: sha512-u/O3vwbptzhMs3L1fQE82ZSLHQQfto5gyZzwteVIEyeaY5Fc7R4dapF/BvRoSYFeqfBk4m0V1Vafq5Pjv25wvA==,
-      }
-    engines: { node: ">= 6" }
 
   csstype@3.2.3:
     resolution:
@@ -7607,12 +7677,6 @@ packages:
       }
     engines: { node: ">=14" }
 
-  encoding-sniffer@0.2.1:
-    resolution:
-      {
-        integrity: sha512-5gvq20T6vfpekVtqrYQsSCFZ1wEg5+wW0/QaZMWkFr6BqD3NfKs0rLCx4rrVlSWJeZb5NBJgVLswK/w2MWU+Gw==,
-      }
-
   engine.io-parser@5.2.3:
     resolution:
       {
@@ -7645,13 +7709,6 @@ packages:
     resolution:
       {
         integrity: sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw==,
-      }
-    engines: { node: ">=0.12" }
-
-  entities@6.0.1:
-    resolution:
-      {
-        integrity: sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==,
       }
     engines: { node: ">=0.12" }
 
@@ -10122,10 +10179,10 @@ packages:
       react: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
       react-dom: ^16.8 || ^17 || ^18 || ^19 || ^19.0.0-rc
 
-  next@16.3.0:
+  next@16.5.0:
     resolution:
       {
-        integrity: sha512-NEdGOzH+08eTXMUp9UYkA99Nhi5N6Thrhc1jgFOQgfgnGK/dA2hRwBpXep+exdFQrnwlRf/3Wixyp8lLBUpE2A==,
+        integrity: sha512-L3GsRCRxyxzQS7TSkr/rHY65hUg7v/GdHEhyHuXJ0SSFkCTbL492gk2OUUVZc6+2hIUIdn6WTaFuTH+LogRFNw==,
       }
     engines: { node: ">=20.9.0" }
     hasBin: true
@@ -10183,12 +10240,6 @@ packages:
     resolution:
       {
         integrity: sha512-1OnlAPZ3zgrk8B91HyRj+eVv+kS5u+Z0SCsak6Xil/kmgEia50ga7zfkumayonZrImffAxPU/5WcyGhzetHNPA==,
-      }
-
-  nth-check@2.1.1:
-    resolution:
-      {
-        integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==,
       }
 
   nypm@0.6.5:
@@ -10414,24 +10465,6 @@ packages:
     resolution:
       {
         integrity: sha512-/2qh0lav6CmI15FzA3i/2Bzk2zCgQhGMkvhOhKNcBVQ1ldgpbfiNTVslmooUmWJcADi1f1kIeynbDRVzNlfR6Q==,
-      }
-
-  parse5-htmlparser2-tree-adapter@7.1.0:
-    resolution:
-      {
-        integrity: sha512-ruw5xyKs6lrpo9x9rCZqZZnIUntICjQAd0Wsmp396Ul9lN/h+ifgVV1x1gZHi8euej6wTfpqX8j+BFQxF0NS/g==,
-      }
-
-  parse5-parser-stream@7.1.2:
-    resolution:
-      {
-        integrity: sha512-JyeQc9iwFLn5TbvvqACIF/VXG6abODeB3Fwmv/TGdLk2LfbWkaySGY72at4+Ty7EkPZj854u4CrICqNk2qIbow==,
-      }
-
-  parse5@7.3.0:
-    resolution:
-      {
-        integrity: sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==,
       }
 
   parseley@0.12.1:
@@ -11527,6 +11560,14 @@ packages:
     engines: { node: ">=10" }
     hasBin: true
 
+  semver@7.8.6:
+    resolution:
+      {
+        integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==,
+      }
+    engines: { node: ">=10" }
+    hasBin: true
+
   serialize-javascript@4.0.0:
     resolution:
       {
@@ -11584,10 +11625,10 @@ packages:
         integrity: sha512-pfVOw8QZIXpMbhBWvzBISicvToTiM5WBF1EeAUZDDSb5Dt29yl4AYbyywbJFSEsRUMr7gJaxqCdr4L3tQf9wVg==,
       }
 
-  sharp@0.35.3:
+  sharp@0.35.6:
     resolution:
       {
-        integrity: sha512-ej0zVHuZGHCiABXcNxeYhpRnPNPAcvbG8RMdBAhDAxLKkCRVSpK3Iyu7qbqw3JMzoj0REeM6f3tJLtVwl0023Q==,
+        integrity: sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA==,
       }
     engines: { node: ">=20.9.0" }
     peerDependencies:
@@ -12403,13 +12444,6 @@ packages:
         integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==,
       }
 
-  undici@7.29.0:
-    resolution:
-      {
-        integrity: sha512-IDxfleLmmbSskfWSUATiN1nfn2rDuvnMOqb5CWR92iIfojA0Ud+ulOAAEQ57LPr9rWmsreUyf5lwyao+7GNNVw==,
-      }
-    engines: { node: ">=20.18.1" }
-
   unicode-canonical-property-names-ecmascript@2.0.1:
     resolution:
       {
@@ -12765,21 +12799,6 @@ packages:
       {
         integrity: sha512-AMcUeyXAhbACL8S2hqqdqOLqvJ8ylmIbNwUIqQujRSouf4+eUFaXbG6F1Rbu+srlJMmxQWsiU7mOJi0nMBfM1g==,
       }
-
-  whatwg-encoding@3.1.1:
-    resolution:
-      {
-        integrity: sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==,
-      }
-    engines: { node: ">=18" }
-    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
-
-  whatwg-mimetype@4.0.0:
-    resolution:
-      {
-        integrity: sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg==,
-      }
-    engines: { node: ">=18" }
 
   whatwg-url@7.1.0:
     resolution:
@@ -14564,108 +14583,108 @@ snapshots:
   "@img/colour@1.1.0":
     optional: true
 
-  "@img/sharp-darwin-arm64@0.35.3":
+  "@img/sharp-darwin-arm64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-darwin-arm64": 1.3.2
+      "@img/sharp-libvips-darwin-arm64": 1.3.5
     optional: true
 
-  "@img/sharp-darwin-x64@0.35.3":
+  "@img/sharp-darwin-x64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-darwin-x64": 1.3.2
+      "@img/sharp-libvips-darwin-x64": 1.3.5
     optional: true
 
-  "@img/sharp-freebsd-wasm32@0.35.3":
+  "@img/sharp-freebsd-wasm32@0.35.6":
     dependencies:
-      "@img/sharp-wasm32": 0.35.3
+      "@img/sharp-wasm32": 0.35.6
     optional: true
 
-  "@img/sharp-libvips-darwin-arm64@1.3.2":
+  "@img/sharp-libvips-darwin-arm64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-darwin-x64@1.3.2":
+  "@img/sharp-libvips-darwin-x64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-arm64@1.3.2":
+  "@img/sharp-libvips-linux-arm64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-arm@1.3.2":
+  "@img/sharp-libvips-linux-arm@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-ppc64@1.3.2":
+  "@img/sharp-libvips-linux-ppc64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-riscv64@1.3.2":
+  "@img/sharp-libvips-linux-riscv64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-s390x@1.3.2":
+  "@img/sharp-libvips-linux-s390x@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linux-x64@1.3.2":
+  "@img/sharp-libvips-linux-x64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linuxmusl-arm64@1.3.2":
+  "@img/sharp-libvips-linuxmusl-arm64@1.3.5":
     optional: true
 
-  "@img/sharp-libvips-linuxmusl-x64@1.3.2":
+  "@img/sharp-libvips-linuxmusl-x64@1.3.5":
     optional: true
 
-  "@img/sharp-linux-arm64@0.35.3":
+  "@img/sharp-linux-arm64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-arm64": 1.3.2
+      "@img/sharp-libvips-linux-arm64": 1.3.5
     optional: true
 
-  "@img/sharp-linux-arm@0.35.3":
+  "@img/sharp-linux-arm@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-arm": 1.3.2
+      "@img/sharp-libvips-linux-arm": 1.3.5
     optional: true
 
-  "@img/sharp-linux-ppc64@0.35.3":
+  "@img/sharp-linux-ppc64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-ppc64": 1.3.2
+      "@img/sharp-libvips-linux-ppc64": 1.3.5
     optional: true
 
-  "@img/sharp-linux-riscv64@0.35.3":
+  "@img/sharp-linux-riscv64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-riscv64": 1.3.2
+      "@img/sharp-libvips-linux-riscv64": 1.3.5
     optional: true
 
-  "@img/sharp-linux-s390x@0.35.3":
+  "@img/sharp-linux-s390x@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-s390x": 1.3.2
+      "@img/sharp-libvips-linux-s390x": 1.3.5
     optional: true
 
-  "@img/sharp-linux-x64@0.35.3":
+  "@img/sharp-linux-x64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linux-x64": 1.3.2
+      "@img/sharp-libvips-linux-x64": 1.3.5
     optional: true
 
-  "@img/sharp-linuxmusl-arm64@0.35.3":
+  "@img/sharp-linuxmusl-arm64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linuxmusl-arm64": 1.3.2
+      "@img/sharp-libvips-linuxmusl-arm64": 1.3.5
     optional: true
 
-  "@img/sharp-linuxmusl-x64@0.35.3":
+  "@img/sharp-linuxmusl-x64@0.35.6":
     optionalDependencies:
-      "@img/sharp-libvips-linuxmusl-x64": 1.3.2
+      "@img/sharp-libvips-linuxmusl-x64": 1.3.5
     optional: true
 
-  "@img/sharp-wasm32@0.35.3":
+  "@img/sharp-wasm32@0.35.6":
     dependencies:
       "@emnapi/runtime": 1.11.3
     optional: true
 
-  "@img/sharp-webcontainers-wasm32@0.35.3":
+  "@img/sharp-webcontainers-wasm32@0.35.6":
     dependencies:
-      "@img/sharp-wasm32": 0.35.3
+      "@img/sharp-wasm32": 0.35.6
     optional: true
 
-  "@img/sharp-win32-arm64@0.35.3":
+  "@img/sharp-win32-arm64@0.35.6":
     optional: true
 
-  "@img/sharp-win32-ia32@0.35.3":
+  "@img/sharp-win32-ia32@0.35.6":
     optional: true
 
-  "@img/sharp-win32-x64@0.35.3":
+  "@img/sharp-win32-x64@0.35.6":
     optional: true
 
   "@ioredis/commands@2.0.0": {}
@@ -14759,34 +14778,81 @@ snapshots:
       "@tybys/wasm-util": 0.10.1
     optional: true
 
-  "@next/env@16.3.0": {}
+  "@next/env@16.5.0": {}
 
   "@next/eslint-plugin-next@15.5.4":
     dependencies:
       fast-glob: 3.3.1
 
-  "@next/swc-darwin-arm64@16.3.0":
+  "@next/safe-image-optimization-darwin-arm64@0.0.5":
     optional: true
 
-  "@next/swc-darwin-x64@16.3.0":
+  "@next/safe-image-optimization-darwin-x64@0.0.5":
     optional: true
 
-  "@next/swc-linux-arm64-gnu@16.3.0":
+  "@next/safe-image-optimization-freebsd-wasm@0.0.5":
     optional: true
 
-  "@next/swc-linux-arm64-musl@16.3.0":
+  "@next/safe-image-optimization-linux-arm64-gnu@0.0.5":
     optional: true
 
-  "@next/swc-linux-x64-gnu@16.3.0":
+  "@next/safe-image-optimization-linux-arm64-musl@0.0.5":
     optional: true
 
-  "@next/swc-linux-x64-musl@16.3.0":
+  "@next/safe-image-optimization-linux-riscv64-gnu@0.0.5":
     optional: true
 
-  "@next/swc-win32-arm64-msvc@16.3.0":
+  "@next/safe-image-optimization-linux-x64-gnu@0.0.5":
     optional: true
 
-  "@next/swc-win32-x64-msvc@16.3.0":
+  "@next/safe-image-optimization-linux-x64-musl@0.0.5":
+    optional: true
+
+  "@next/safe-image-optimization-webcontainers-wasm@0.0.5":
+    optional: true
+
+  "@next/safe-image-optimization-win32-arm64-msvc@0.0.5":
+    optional: true
+
+  "@next/safe-image-optimization-win32-x64-msvc@0.0.5":
+    optional: true
+
+  "@next/safe-image-optimization@0.0.5":
+    optionalDependencies:
+      "@next/safe-image-optimization-darwin-arm64": 0.0.5
+      "@next/safe-image-optimization-darwin-x64": 0.0.5
+      "@next/safe-image-optimization-freebsd-wasm": 0.0.5
+      "@next/safe-image-optimization-linux-arm64-gnu": 0.0.5
+      "@next/safe-image-optimization-linux-arm64-musl": 0.0.5
+      "@next/safe-image-optimization-linux-riscv64-gnu": 0.0.5
+      "@next/safe-image-optimization-linux-x64-gnu": 0.0.5
+      "@next/safe-image-optimization-linux-x64-musl": 0.0.5
+      "@next/safe-image-optimization-webcontainers-wasm": 0.0.5
+      "@next/safe-image-optimization-win32-arm64-msvc": 0.0.5
+      "@next/safe-image-optimization-win32-x64-msvc": 0.0.5
+
+  "@next/swc-darwin-arm64@16.5.0":
+    optional: true
+
+  "@next/swc-darwin-x64@16.5.0":
+    optional: true
+
+  "@next/swc-linux-arm64-gnu@16.5.0":
+    optional: true
+
+  "@next/swc-linux-arm64-musl@16.5.0":
+    optional: true
+
+  "@next/swc-linux-x64-gnu@16.5.0":
+    optional: true
+
+  "@next/swc-linux-x64-musl@16.5.0":
+    optional: true
+
+  "@next/swc-win32-arm64-msvc@16.5.0":
+    optional: true
+
+  "@next/swc-win32-x64-msvc@16.5.0":
     optional: true
 
   "@noble/ciphers@2.1.1": {}
@@ -15742,13 +15808,11 @@ snapshots:
       magic-string: 0.25.9
       string.prototype.matchall: 4.0.12
 
-  "@swc/helpers@0.5.15":
-    dependencies:
-      tslib: 2.8.1
-
   "@swc/helpers@0.5.19":
     dependencies:
       tslib: 2.8.1
+
+  "@swc/helpers@0.5.24": {}
 
   "@tabby_ai/hijri-converter@1.0.5": {}
 
@@ -16542,7 +16606,7 @@ snapshots:
       "@typescript-eslint/visitor-keys": 8.56.1
       debug: 4.4.3(supports-color@8.1.1)
       minimatch: 10.2.4
-      semver: 7.7.4
+      semver: 7.8.5
       tinyglobby: 0.2.15
       ts-api-utils: 2.4.0(typescript@5.9.3)
       typescript: 5.9.3
@@ -17005,7 +17069,7 @@ snapshots:
 
   baseline-browser-mapping@2.10.0: {}
 
-  better-auth@1.6.26(@prisma/client@6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3))(next@16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0))(prisma@6.19.2(typescript@5.9.3))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(vitest@5.0.5):
+  better-auth@1.6.26(@prisma/client@6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3))(next@16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(prisma@6.19.2(typescript@5.9.3))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(vitest@5.0.5):
     dependencies:
       "@better-auth/core": 1.6.26(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-call@1.3.7(zod@4.3.6))(jose@6.1.3)(kysely@0.29.4)(nanostores@1.1.1)
       "@better-auth/drizzle-adapter": 1.6.26(@better-auth/core@1.6.26(@better-auth/utils@0.4.2)(@better-fetch/fetch@1.3.1)(better-call@1.3.7(zod@4.3.6))(jose@6.1.3)(kysely@0.29.4)(nanostores@1.1.1))(@better-auth/utils@0.4.2)
@@ -17026,7 +17090,7 @@ snapshots:
       zod: 4.3.6
     optionalDependencies:
       "@prisma/client": 6.19.2(prisma@6.19.2(typescript@5.9.3))(typescript@5.9.3)
-      next: 16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0)
+      next: 16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       prisma: 6.19.2(typescript@5.9.3)
       react: 19.1.1
       react-dom: 19.1.1(react@19.1.1)
@@ -17049,8 +17113,6 @@ snapshots:
   big.js@5.2.2: {}
 
   binary-extensions@2.3.0: {}
-
-  boolbase@1.0.0: {}
 
   bowser@2.14.1: {}
 
@@ -17137,29 +17199,6 @@ snapshots:
       supports-color: 7.2.0
 
   chalk@5.6.2: {}
-
-  cheerio-select@2.1.0:
-    dependencies:
-      boolbase: 1.0.0
-      css-select: 5.2.2
-      css-what: 6.2.2
-      domelementtype: 2.3.0
-      domhandler: 5.0.3
-      domutils: 3.2.2
-
-  cheerio@1.2.0:
-    dependencies:
-      cheerio-select: 2.1.0
-      dom-serializer: 2.0.0
-      domhandler: 5.0.3
-      domutils: 3.2.2
-      encoding-sniffer: 0.2.1
-      htmlparser2: 10.1.0
-      parse5: 7.3.0
-      parse5-htmlparser2-tree-adapter: 7.1.0
-      parse5-parser-stream: 7.1.2
-      undici: 7.29.0
-      whatwg-mimetype: 4.0.0
 
   chevrotain-allstar@0.3.1(chevrotain@11.0.3):
     dependencies:
@@ -17376,20 +17415,10 @@ snapshots:
 
   css-mediaquery@0.1.2: {}
 
-  css-select@5.2.2:
-    dependencies:
-      boolbase: 1.0.0
-      css-what: 6.2.2
-      domhandler: 5.0.3
-      domutils: 3.2.2
-      nth-check: 2.1.1
-
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
       source-map-js: 1.2.1
-
-  css-what@6.2.2: {}
 
   csstype@3.2.3: {}
 
@@ -17820,11 +17849,6 @@ snapshots:
 
   empathic@2.0.0: {}
 
-  encoding-sniffer@0.2.1:
-    dependencies:
-      iconv-lite: 0.6.3
-      whatwg-encoding: 3.1.1
-
   engine.io-parser@5.2.3: {}
 
   engine.io@6.6.9(supports-color@8.1.1):
@@ -17855,8 +17879,6 @@ snapshots:
       tapable: 2.3.3
 
   entities@4.5.0: {}
-
-  entities@6.0.1: {}
 
   entities@7.0.1: {}
 
@@ -18738,7 +18760,7 @@ snapshots:
 
   is-bun-module@2.0.0:
     dependencies:
-      semver: 7.7.4
+      semver: 7.8.5
 
   is-callable@1.2.7: {}
 
@@ -19385,12 +19407,12 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next-pwa@5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(esbuild@0.28.1)(next@16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0))(supports-color@8.1.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30)):
+  next-pwa@5.6.0(@babel/core@7.29.7(supports-color@8.1.1))(esbuild@0.28.1)(next@16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(supports-color@8.1.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30)):
     dependencies:
       babel-loader: 8.4.1(@babel/core@7.29.7(supports-color@8.1.1))(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
       clean-webpack-plugin: 4.0.0(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
       globby: 11.1.0
-      next: 16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0)
+      next: 16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       terser-webpack-plugin: 5.3.16(esbuild@0.28.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
       workbox-webpack-plugin: 6.6.0(supports-color@8.1.1)(webpack@5.105.3(esbuild@0.28.1)(lightningcss@1.31.1)(postcss@8.5.30))
       workbox-window: 6.6.0
@@ -19408,10 +19430,11 @@ snapshots:
       react: 19.1.1
       react-dom: 19.1.1(react@19.1.1)
 
-  next@16.3.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)(sass@1.51.0):
+  next@16.5.0(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@24.10.15)(react-dom@19.1.1(react@19.1.1))(react@19.1.1):
     dependencies:
-      "@next/env": 16.3.0
-      "@swc/helpers": 0.5.15
+      "@next/env": 16.5.0
+      "@next/safe-image-optimization": 0.0.5
+      "@swc/helpers": 0.5.24
       baseline-browser-mapping: 2.10.0
       caniuse-lite: 1.0.30001774
       postcss: 8.5.23
@@ -19419,18 +19442,18 @@ snapshots:
       react-dom: 19.1.1(react@19.1.1)
       styled-jsx: 5.1.6(@babel/core@7.29.7(supports-color@8.1.1))(react@19.1.1)
     optionalDependencies:
-      "@next/swc-darwin-arm64": 16.3.0
-      "@next/swc-darwin-x64": 16.3.0
-      "@next/swc-linux-arm64-gnu": 16.3.0
-      "@next/swc-linux-arm64-musl": 16.3.0
-      "@next/swc-linux-x64-gnu": 16.3.0
-      "@next/swc-linux-x64-musl": 16.3.0
-      "@next/swc-win32-arm64-msvc": 16.3.0
-      "@next/swc-win32-x64-msvc": 16.3.0
-      sass: 1.51.0
-      sharp: 0.35.3(@types/node@24.10.15)
+      "@next/swc-darwin-arm64": 16.5.0
+      "@next/swc-darwin-x64": 16.5.0
+      "@next/swc-linux-arm64-gnu": 16.5.0
+      "@next/swc-linux-arm64-musl": 16.5.0
+      "@next/swc-linux-x64-gnu": 16.5.0
+      "@next/swc-linux-x64-musl": 16.5.0
+      "@next/swc-win32-arm64-msvc": 16.5.0
+      "@next/swc-win32-x64-msvc": 16.5.0
+      sharp: 0.35.6(@types/node@24.10.15)
     transitivePeerDependencies:
       - "@babel/core"
+      - "@next/safe-image-optimization-wasm32"
       - "@types/node"
       - babel-plugin-macros
 
@@ -19450,10 +19473,6 @@ snapshots:
   normalize-path@3.0.0: {}
 
   normalize-wheel@1.0.1: {}
-
-  nth-check@2.1.1:
-    dependencies:
-      boolbase: 1.0.0
 
   nypm@0.6.5:
     dependencies:
@@ -19591,19 +19610,6 @@ snapshots:
       lines-and-columns: 1.2.4
 
   parse-srcset@1.0.2: {}
-
-  parse5-htmlparser2-tree-adapter@7.1.0:
-    dependencies:
-      domhandler: 5.0.3
-      parse5: 7.3.0
-
-  parse5-parser-stream@7.1.2:
-    dependencies:
-      parse5: 7.3.0
-
-  parse5@7.3.0:
-    dependencies:
-      entities: 6.0.1
 
   parseley@0.12.1:
     dependencies:
@@ -20363,6 +20369,9 @@ snapshots:
 
   semver@7.8.5: {}
 
+  semver@7.8.6:
+    optional: true
+
   serialize-javascript@4.0.0:
     dependencies:
       randombytes: 2.1.0
@@ -20401,37 +20410,37 @@ snapshots:
 
   shallow-equal@3.1.0: {}
 
-  sharp@0.35.3(@types/node@24.10.15):
+  sharp@0.35.6(@types/node@24.10.15):
     dependencies:
       "@img/colour": 1.1.0
       detect-libc: 2.1.2
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
-      "@img/sharp-darwin-arm64": 0.35.3
-      "@img/sharp-darwin-x64": 0.35.3
-      "@img/sharp-freebsd-wasm32": 0.35.3
-      "@img/sharp-libvips-darwin-arm64": 1.3.2
-      "@img/sharp-libvips-darwin-x64": 1.3.2
-      "@img/sharp-libvips-linux-arm": 1.3.2
-      "@img/sharp-libvips-linux-arm64": 1.3.2
-      "@img/sharp-libvips-linux-ppc64": 1.3.2
-      "@img/sharp-libvips-linux-riscv64": 1.3.2
-      "@img/sharp-libvips-linux-s390x": 1.3.2
-      "@img/sharp-libvips-linux-x64": 1.3.2
-      "@img/sharp-libvips-linuxmusl-arm64": 1.3.2
-      "@img/sharp-libvips-linuxmusl-x64": 1.3.2
-      "@img/sharp-linux-arm": 0.35.3
-      "@img/sharp-linux-arm64": 0.35.3
-      "@img/sharp-linux-ppc64": 0.35.3
-      "@img/sharp-linux-riscv64": 0.35.3
-      "@img/sharp-linux-s390x": 0.35.3
-      "@img/sharp-linux-x64": 0.35.3
-      "@img/sharp-linuxmusl-arm64": 0.35.3
-      "@img/sharp-linuxmusl-x64": 0.35.3
-      "@img/sharp-webcontainers-wasm32": 0.35.3
-      "@img/sharp-win32-arm64": 0.35.3
-      "@img/sharp-win32-ia32": 0.35.3
-      "@img/sharp-win32-x64": 0.35.3
+      "@img/sharp-darwin-arm64": 0.35.6
+      "@img/sharp-darwin-x64": 0.35.6
+      "@img/sharp-freebsd-wasm32": 0.35.6
+      "@img/sharp-libvips-darwin-arm64": 1.3.5
+      "@img/sharp-libvips-darwin-x64": 1.3.5
+      "@img/sharp-libvips-linux-arm": 1.3.5
+      "@img/sharp-libvips-linux-arm64": 1.3.5
+      "@img/sharp-libvips-linux-ppc64": 1.3.5
+      "@img/sharp-libvips-linux-riscv64": 1.3.5
+      "@img/sharp-libvips-linux-s390x": 1.3.5
+      "@img/sharp-libvips-linux-x64": 1.3.5
+      "@img/sharp-libvips-linuxmusl-arm64": 1.3.5
+      "@img/sharp-libvips-linuxmusl-x64": 1.3.5
+      "@img/sharp-linux-arm": 0.35.6
+      "@img/sharp-linux-arm64": 0.35.6
+      "@img/sharp-linux-ppc64": 0.35.6
+      "@img/sharp-linux-riscv64": 0.35.6
+      "@img/sharp-linux-s390x": 0.35.6
+      "@img/sharp-linux-x64": 0.35.6
+      "@img/sharp-linuxmusl-arm64": 0.35.6
+      "@img/sharp-linuxmusl-x64": 0.35.6
+      "@img/sharp-webcontainers-wasm32": 0.35.6
+      "@img/sharp-win32-arm64": 0.35.6
+      "@img/sharp-win32-ia32": 0.35.6
+      "@img/sharp-win32-x64": 0.35.6
       "@types/node": 24.10.15
     optional: true
 
@@ -20901,8 +20910,6 @@ snapshots:
 
   undici-types@7.16.0: {}
 
-  undici@7.29.0: {}
-
   unicode-canonical-property-names-ecmascript@2.0.1: {}
 
   unicode-match-property-ecmascript@2.0.0:
@@ -21130,12 +21137,6 @@ snapshots:
       - uglify-js
 
   webworkify@1.5.0: {}
-
-  whatwg-encoding@3.1.1:
-    dependencies:
-      iconv-lite: 0.6.3
-
-  whatwg-mimetype@4.0.0: {}
 
   whatwg-url@7.1.0:
     dependencies:
